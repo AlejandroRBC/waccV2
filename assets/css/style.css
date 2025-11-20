@@ -1,0 +1,205 @@
+/* === Estilo General === */
+body {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e8e4dc 100%);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* === Navbar === */
+.navbar {
+    background: linear-gradient(90deg, #125c4f, #2b807b);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    color: #fff !important;
+}
+
+.nav-link {
+    color: #f1f1f1 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #ffd166 !important;
+}
+
+/* === Tarjetas === */
+.card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background: linear-gradient(90deg, #c97b32, #e8a24c);
+    color: #fff;
+    font-weight: 600;
+    border-top-left-radius: 16px !important;
+    border-top-right-radius: 16px !important;
+}
+
+/* === Botones === */
+.btn-primary {
+    background: linear-gradient(90deg, #2b807b, #1b6b5f);
+    border: none;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #1b6b5f, #14534a);
+    transform: scale(1.02);
+}
+
+.btn-warning {
+    background: linear-gradient(90deg, #e8a24c, #d77f28);
+    border: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(90deg, #d77f28, #b86c1e);
+}
+
+/* === Formularios === */
+form input,
+form textarea,
+form select {
+    border-radius: 10px !important;
+    border: 1px solid #ccc;
+    padding: 0.6rem;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #2b807b;
+    box-shadow: 0 0 4px rgba(43, 128, 123, 0.5);
+}
+
+/* === Títulos === */
+h1,
+h2,
+h3 {
+    color: #2b807b;
+    font-weight: 600;
+}
+
+h2.section-title {
+    border-left: 6px solid #e8a24c;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+/* === Footer === */
+footer {
+    background: #125c4f;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* === Tarjetas de lista === */
+.table {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #2b807b;
+    color: #fff;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f9f8;
+}
+
+/* === Animaciones === */
+.fade-in {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Tema Claro (por defecto) */
+body.tema-claro {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e8e4dc 100%);
+}
+
+/* Tema Oscuro */
+body.tema-oscuro {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2b2b2b 100%);
+}
+
+/* Navbar Oscura */
+body.tema-oscuro .navbar {
+    background: linear-gradient(90deg, #333, #222);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+body.tema-oscuro .navbar-brand,
+body.tema-oscuro .nav-link {
+    color: #f5f5f5 !important;
+}
+
+/* Tarjetas en modo oscuro */
+body.tema-oscuro .card {
+    background-color: #2c2c2c;
+    color: #f5f5f5;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.05);
+}
+
+/* Tablas oscuras */
+body.tema-oscuro .table {
+    background-color: #2e2e2e;
+    color: #e0e0e0;
+}
+
+body.tema-oscuro .table thead {
+    background-color: #444;
+}
+
+/* Botones ajustados */
+body.tema-oscuro .btn-primary {
+    background: linear-gradient(90deg, #1b6b5f, #125c4f);
+}
+
+body.tema-oscuro .btn-warning {
+    background: linear-gradient(90deg, #b86c1e, #8a4d10);
+}
+
+/* Formularios */
+body.tema-oscuro input,
+body.tema-oscuro textarea,
+body.tema-oscuro select {
+    background-color: #3a3a3a;
+    color: #fff;
+    border-color: #666;
+}
